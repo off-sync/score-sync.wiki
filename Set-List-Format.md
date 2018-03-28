@@ -1,6 +1,7 @@
 Set Lists are stored in a JSON based format.
 
-`{
+```
+{
   "title": <string>,
   "date": <date>,
   "sets": [
@@ -20,4 +21,5 @@ Set Lists are stored in a JSON based format.
       ]
     }
   ]
-}`
+}
+```
