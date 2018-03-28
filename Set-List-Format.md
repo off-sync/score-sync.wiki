@@ -10,7 +10,7 @@ Set Lists are stored in a JSON based format.
         {
           "songs": [
             {
-              "id": <guid>,
+              "id": <string>,
               "title": <string>,
               "artist": <string>,
               "key": <string>,
@@ -35,7 +35,7 @@ Example:
         {
           "songs": [
             {
-              "id": "",
+              "id": "........-....-....-....-............",
               "title": "Let Me Entertain You",
               "artist": "Robbie Williams",
               "key": "E",
