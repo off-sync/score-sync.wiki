@@ -14,7 +14,8 @@ Set Lists are stored in a JSON based format.
               "title": <string>,
               "artist": <string>,
               "key": <string>,
-              "tempo": <int>
+              "tempo": <int>,
+              "comments": <string>
             }
           ]
         }
@@ -39,7 +40,8 @@ Example:
               "title": "Let Me Entertain You",
               "artist": "Robbie Williams",
               "key": "E",
-              "tempo": 125
+              "tempo": 125,
+              "comments": "Sliding guitar intro"
             }
           ]
         }
