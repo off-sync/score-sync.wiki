@@ -23,3 +23,28 @@ Set Lists are stored in a JSON based format.
   ]
 }
 ```
+
+Example:
+```
+{
+  "title": "Wedding",
+  "date": 2018-03-23T20:35:00,
+  "sets": [
+    {
+      "blocks": [
+        {
+          "songs": [
+            {
+              "id": "",
+              "title": "Let Me Entertain You",
+              "artist": "Robbie Williams",
+              "key": "E",
+              "tempo": 125
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
