@@ -3,7 +3,7 @@ Set Lists are stored in a JSON based format.
 ```
 {
   "title": <string>,
-  "date": <date>,
+  "date": <string>,
   "sets": [
     {
       "blocks": [
@@ -28,7 +28,7 @@ Example:
 ```
 {
   "title": "Wedding",
-  "date": 2018-03-23T20:35:00,
+  "date": "2018-03-23T18:35:00.000Z",
   "sets": [
     {
       "blocks": [
