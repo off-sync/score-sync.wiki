@@ -28,7 +28,7 @@ Example:
 ```
 {
   "title": "Wedding",
-  "date": "2018-03-23T18:35:00.000Z",
+  "date": "2018-03-23T18:35:00Z",
   "sets": [
     {
       "blocks": [
